@@ -1,0 +1,16 @@
+Name: Khian Carasicas
+
+About me:
+I build websites.
+I use Spring Boot for backend.
+I use Next.js for frontend.
+I am learning AI-integrated projects.
+I am learning Docker.
+I am from Legazpi City, Albay.
+
+Skills:
+Java
+Spring Boot
+Next.js
+TypeScript
+Docker

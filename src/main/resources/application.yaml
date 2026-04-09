@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: portfolio-ai-assistant
+
+  ai:
+    model:
+      chat: google-genai
+    google:
+      genai:
+        api-key: ${GEMINI_API_KEY}
+        chat:
+          options:
+            model: gemini-2.5-flash-lite
+            temperature: 0.7
+
+server:
+  port: 8080
