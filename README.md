@@ -1,6 +1,6 @@
-# Portfolio AI Assistant
+# Portfolio AI Chat
 
-An AI-powered chat assistant for a personal portfolio, built with **Spring Boot** and **Spring AI** with **Google's Gemini API**. It answers questions about the portfolio owner using context-aware responses driven by a simple Retrieval-Augmented Generation (RAG) pattern.
+An AI-powered chat for a personal portfolio, built with **Spring Boot** and **Spring AI** with **Google's Gemini API**. It answers questions about the portfolio owner using context-aware responses driven by a simple Retrieval-Augmented Generation (RAG) pattern.
 
 ---
 
